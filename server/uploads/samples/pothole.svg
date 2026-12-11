@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect y="230" width="800" height="270" fill="#475569"/>
+  <path d="M0 245 L800 245" stroke="#94A3B8" stroke-width="6" stroke-dasharray="28 18"/>
+  <path d="M220 355 Q310 315 430 335 Q535 352 505 405 Q410 435 280 418 Q205 395 220 355 Z" fill="#1E293B" stroke="#F59E0B" stroke-width="5"/>
+  <path d="M250 370 Q350 345 460 365 Q480 390 420 408 Q315 415 250 370 Z" fill="#0F172A"/>
+  <polygon points="610,190 660,295 560,295" fill="#F97316"/>
+  <rect x="550" y="295" width="120" height="16" rx="4" fill="#EA580C"/>
+  <rect x="572" y="245" width="76" height="16" fill="#FFFFFF"/>
+  <rect x="40" y="34" width="265" height="44" rx="10" fill="#0F2942" opacity="0.9"/>
+  <text x="60" y="62" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Road Damage &amp; Pothole Evidence</text>
+</svg>

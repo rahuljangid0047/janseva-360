@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#ECFEFF"/>
+  <rect y="330" width="800" height="170" fill="#CBD5E1"/>
+  <rect x="260" y="185" width="150" height="185" rx="12" fill="#047857"/>
+  <rect x="248" y="168" width="174" height="26" rx="6" fill="#065F46"/>
+  <circle cx="315" cy="148" r="24" fill="#64748B"/>
+  <circle cx="355" cy="140" r="28" fill="#475569"/>
+  <circle cx="390" cy="155" r="22" fill="#94A3B8"/>
+  <circle cx="455" cy="342" r="32" fill="#64748B"/>
+  <circle cx="510" cy="350" r="36" fill="#475569"/>
+  <circle cx="565" cy="355" r="28" fill="#94A3B8"/>
+  <rect x="468" y="315" width="44" height="32" rx="6" fill="#0EA5E9"/>
+  <rect x="40" y="34" width="295" height="44" rx="10" fill="#0F2942" opacity="0.9"/>
+  <text x="60" y="62" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Sanitation Overflow Evidence</text>
+</svg>

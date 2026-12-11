@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#F1F5F9"/>
+  <rect y="275" width="800" height="225" fill="#64748B"/>
+  <rect x="250" y="295" width="300" height="48" rx="6" fill="#334155"/>
+  <line x1="280" y1="295" x2="280" y2="343" stroke="#94A3B8" stroke-width="6"/>
+  <line x1="330" y1="295" x2="330" y2="343" stroke="#94A3B8" stroke-width="6"/>
+  <line x1="380" y1="295" x2="380" y2="343" stroke="#94A3B8" stroke-width="6"/>
+  <line x1="430" y1="295" x2="430" y2="343" stroke="#94A3B8" stroke-width="6"/>
+  <line x1="480" y1="295" x2="480" y2="343" stroke="#94A3B8" stroke-width="6"/>
+  <ellipse cx="400" cy="390" rx="260" ry="60" fill="#0F766E" opacity="0.45"/>
+  <rect x="40" y="34" width="285" height="44" rx="10" fill="#0F2942" opacity="0.9"/>
+  <text x="60" y="62" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Drainage &amp; Sewage Evidence</text>
+</svg>

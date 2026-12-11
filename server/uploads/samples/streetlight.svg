@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0F172A"/>
+  <circle cx="150" cy="110" r="2.5" fill="#94A3B8"/>
+  <circle cx="650" cy="90" r="2" fill="#94A3B8"/>
+  <rect y="360" width="800" height="140" fill="#1E293B"/>
+  <rect x="385" y="135" width="16" height="230" fill="#64748B"/>
+  <path d="M393 140 Q435 125 468 148" fill="none" stroke="#64748B" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="472" cy="156" rx="22" ry="10" fill="#475569"/>
+  <line x1="452" y1="175" x2="492" y2="215" stroke="#EF4444" stroke-width="5" stroke-linecap="round"/>
+  <line x1="492" y1="175" x2="452" y2="215" stroke="#EF4444" stroke-width="5" stroke-linecap="round"/>
+  <rect x="40" y="34" width="285" height="44" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="60" y="62" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#F8FAFC">Broken Streetlight Evidence</text>
+</svg>
